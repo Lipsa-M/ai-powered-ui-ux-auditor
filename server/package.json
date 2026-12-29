@@ -1,0 +1,26 @@
+{
+  "name": "ui-reviewer-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API that captures a web page and reviews its design, accessibility and SEO",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.6",
+    "ipaddr.js": "^2.5.0",
+    "playwright": "1.61.1"
+  }
+}
