@@ -51,7 +51,7 @@ To audit a site running on your own computer, set `ALLOW_PRIVATE_URLS=true` in `
 The server needs a host that can run Docker, because it runs a browser. The client is a static site.
 
 1. **Server on [Render](https://render.com)**: New > Blueprint, and pick this repository. `render.yaml` at the repository root sets it up. Enter `GEMINI_API_KEY` when asked, and any placeholder for `CLIENT_ORIGIN` for now.
-2. **Client on [Vercel](https://vercel.com)**: import the repository, set **Root Directory** to `ai-powered-ui-ux-auditor/client`, and add `VITE_API_BASE_URL` with your Render address.
+2. **Client on [Vercel](https://vercel.com)**: import the repository, set **Root Directory** to `client`, and add `VITE_API_BASE_URL` with your Render address.
 3. Back on Render, set `CLIENT_ORIGIN` to your Vercel address, with no slash at the end.
 
 On Render's free plan the server sleeps after 15 minutes without visitors and takes about a minute to wake. Screenshots are lost when it restarts.

@@ -9,7 +9,6 @@ React client + Express server. The Python files in the parent `Lipsa/` folder ar
   `npm run lint`, `npm run build`
 - Settings are described in `server/.env.example`. The client uses `VITE_API_BASE_URL` only when deployed.
   Never print or commit keys.
-- Git root is the parent `Lipsa/` folder, which is why `render.yaml` is there.
 
 ## Request flow
 1. `client/src/App.jsx` holds the app state. `client/src/config/api.js` makes the requests and words their errors.
